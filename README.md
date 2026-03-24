@@ -1,5 +1,8 @@
 # merge-muse
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Interactive terminal tool for resolving git merge conflicts with smart suggestions. Analyzes conflict types, suggests resolution strategies, and learns from your choices.
 
 ## Features
